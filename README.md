@@ -45,6 +45,8 @@ I'm currently using [all four of these scanners](https://github.com/johnbillion/
   Provides network egress filtering and runtime security for GitHub-hosted and self-hosted runners.
 * [Secure-Repo](https://github.com/step-security/secure-repo)  
   Automatically applies security best practices in your GitHub repository. Covers GitHub Actions workflows plus a few other security related configurations.
+* [SkyGate Computer-Use Safety & Replay Gate](https://github.com/marketplace/actions/skygate-computer-use-safety-replay-gate)  
+  Audits SHA-256 hash-chained computer-use agent trajectory logs and enforces zero-unsafe-approval safety gates in GitHub Actions workflows.
 
 ## Shell script scanning
 
